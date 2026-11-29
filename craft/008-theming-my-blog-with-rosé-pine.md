@@ -92,3 +92,13 @@ Before using it, you need to declare `color-scheme` to tell the browser which co
 Compared to the traditional approach, `light-dark()` keeps both colors on the same line, less code and the relationship is immediately clear. Since 2024, major browsers have all shipped support, so it's production-ready.
 
 If you look closely, you'll notice my site's favicon uses a gradient from Love to Gold—warm and cozy, which is exactly the feeling I'm going for.
+
+---
+- But English conversations, **especially** with native speakers can be a little bit stressful.
+- They can make you nervous, they can even make you a little bit afraid or scared, and so sometimes we are avoid having real conversations.
+- Well in this English lesson I'm going to give you five **pieces** of advice.
+- You should be doing a lot of English listening practice.
+- So it's vitally important that you spent time watching **YouTube** videos, watching English reality television, listening to English podcasts.
+- So the best way to avid this is of course to practice your pronunciation.
+- You need to take time each day to say words out loud in English.
+- You don't have to have a conversation in order to practice pronunciation.
