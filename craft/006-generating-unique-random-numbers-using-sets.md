@@ -6,7 +6,6 @@ tags:
 references:
   - https://www.smashingmagazine.com/2024/08/generating-unique-random-numbers-javascript-using-sets/
 ---
-
 JavaScript's built-in `Math.random()` method is great for generating random floating-point numbers that you can convert to integers. However, it has one significant limitation: it can't guarantee uniqueness across multiple calls. If you need to generate a series of unique random numbers, you'll need a more sophisticated approach.
 
 In this article, we'll explore how to solve this problem using JavaScript's `Set` object, which naturally ensures uniqueness among its elements.

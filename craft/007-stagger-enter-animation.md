@@ -4,7 +4,6 @@ date: 2025-09-25 20:17:45
 tags:
   - CSS/Animation
 ---
-
 Recently I was redesigning my blog, I added stagger enter animations to all pages using Framer Motion.
 
 A stagger animation makes child elements animate one after another with a delay. Instead of all animating at once, each element appears in sequence, creating a smooth, rhythmic effect.
